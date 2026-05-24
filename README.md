@@ -69,10 +69,10 @@ python digital_clock.py
 
 The project uses:
 
-- `Tk()` → Creates the main window
-- `Label()` → Displays the time
-- `strftime()` → Gets current system time
-- `after()` → Updates the clock every second
+- `Tk()` : Creates the main window
+- `Label()` : Displays the time
+- `strftime()` : Gets current system time
+- `after()` : Updates the clock every second
 
 ---
 
